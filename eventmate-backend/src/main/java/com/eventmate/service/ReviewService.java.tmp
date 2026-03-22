@@ -1,0 +1,5 @@
+  public List<ReviewResponse> getAllApprovedReviews() {
+        return reviewRepository.findAll().stream()
+                .filter(r -> r.getStatus() == Review.Status.APPROVED)
+                .map(this::mapToResponse).collect(Collectors.toList());
+    }

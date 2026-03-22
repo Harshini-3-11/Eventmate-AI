@@ -1,0 +1,4 @@
+.ev-hero{border-radius:14px;padding:36px 28px;display:flex;align-items:center;gap:22px;margin-bottom:24px}
+.ev-hero-emoji{font-size:4.5rem;flex-shrink:0}
+.ev-detail-layout{display:grid;grid-template-columns:1fr 320px;gap:22px}
+@media(max-width:900px){.ev-detail-layout{grid-template-columns:1fr}}
